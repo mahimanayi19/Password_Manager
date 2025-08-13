@@ -1,0 +1,126 @@
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e90ff, #32cd32, #800080, #ffb6c1, #800000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container styling */
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 380px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1e90ff; /* Blue */
+    text-shadow: 1px 1px 2px #32cd32;
+}
+
+h2 {
+    text-align: center;
+    color: #800080; /* Purple */
+    margin-top: 25px;
+}
+
+/* Form elements */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #800000; /* Maroon */
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #1e90ff; /* Blue border */
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #32cd32; /* Green on focus */
+    box-shadow: 0 0 8px #32cd32;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#generate {
+    background: #ff69b4; /* Light pink */
+    margin-top: 5px;
+}
+
+#generate:hover {
+    background: #ff1493; /* Darker pink */
+}
+
+#save {
+    width: 100%;
+    background: #800000; /* Maroon */
+    margin-top: 10px;
+}
+
+#save:hover {
+    background: #a00000;
+}
+
+/* Password list */
+#password-list {
+    margin-top: 15px;
+}
+
+.password-item {
+    background: linear-gradient(120deg, #1e90ff, #32cd32);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.password-info span {
+    display: block;
+}
+
+.password-buttons button {
+    margin-left: 5px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-weight: normal;
+    color: white;
+}
+
+.password-buttons button:nth-child(1) { background: #800080; } /* Purple */
+.password-buttons button:nth-child(2) { background: #32cd32; } /* Green */
+.password-buttons button:nth-child(3) { background: #ff69b4; } /* Light pink */
+
+.password-buttons button:hover {
+    opacity: 0.8;
+}
